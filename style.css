@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color:rgb(5, 69, 73);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+h2{
+    color: azure;
+}
+.container {
+  height: 70vmin;
+  width: 70vmin;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.box {
+  height: 60vmin;
+  width: 60vmin;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5vmin;
+}
+.btn {
+  height: 18vmin;
+  width: 18vmin;
+  border-radius: 7px;
+  border: none;
+  background-color: blanchedalmond;
+  box-shadow: 0 0 1rem rgba(0, 0, 0, 0.4);
+  font-size: 8vmin;
+  color: black;
+  cursor: pointer;
+}
+.btn:hover {
+  background-color: rgb(204, 152, 74);
+}
+#newbtn{
+   height: 30px;
+  width: 100px;
+  background-color: rgb(7, 48, 49);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+.resetbtn {
+  height: 30px;
+  width: 100px;
+  background-color: rgb(7, 48, 49);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+.newbtn:hover,
+.resetbtn:hover {
+  background-color: darkcyan;
+}
+#msg {
+  color: rgb(196, 236, 236);
+  font-size: 5vmin;
+}
+.msg-container {
+  margin-bottom: 20px;
+}
+.hide {
+  display: none;
+}
